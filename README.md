@@ -1,1 +1,28 @@
-# daily-github-discoveries
+# Daily GitHub Discoveries
+
+A daily, independently curated showcase of useful open-source GitHub repositories.
+
+Each edition includes direct source links, a plain-English explanation, practical use cases, and dated verification notes.
+
+## Browse the editions
+
+| Date | Project | Area |
+|---|---|---|
+| [2026-12-27](discoveries/2026-12-27-awesome-selfhosted.md) | [awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | Self-hosting, infrastructure, developer tools |
+
+## Editorial standards
+
+1. Verify that each repository is public and exists before featuring it.
+2. Link to primary sources. Treat star counts as time-sensitive snapshots, never permanent facts.
+3. Record the date and source used for each metric. If a metric cannot be verified, say so.
+4. Do not claim a license, security status, maintenance level, or feature that has not been checked.
+5. Avoid repeating projects already featured in this collection.
+6. This is an independent discovery collection; it is not affiliated with or endorsed by featured projects.
+
+## Verification
+
+Information is checked against the featured repository's GitHub page and README. Where GitHub API fields are unavailable through the connected tools, editions label secondary-source metrics and link to the source.
+
+---
+
+Maintained by [@itsdivyanshux23](https://github.com/itsdivyanshux23).
