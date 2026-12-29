@@ -8,6 +8,7 @@ Each edition includes direct source links, a plain-English explanation, practica
 
 | Date | Project | Area |
 |---|---|---|
+| [2026-12-29](discoveries/2026-12-29-netbird.md) | [NetBird](https://github.com/netbirdio/netbird) | Cybersecurity · networking · zero-trust access |
 | [2026-12-28](discoveries/2026-12-28-microsoft-markitdown.md) | [MarkItDown](https://github.com/microsoft/markitdown) | Python · document processing · LLM tooling |
 | [2026-12-27](discoveries/2026-12-27-awesome-selfhosted.md) | [awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) | Self-hosting, infrastructure, developer tools |
 
