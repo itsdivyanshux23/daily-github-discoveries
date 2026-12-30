@@ -14,7 +14,7 @@ That sounds like a small implementation detail. It changes how you decide what b
 - **Stars:** 65,023
 - **Forks:** 4,019
 - **Topics on GitHub:** astro, blog, browser, components, hybrid, islands, node, server, static, static-site-generator, universal
-- **License:** The repository includes an MIT LICENSE file. It also contains additional MIT notices for portions originating from SvelteKit and Vite. GitHub's repository metadata currently reports NOASSERTION, so check the relevant package and dependency notices when doing a formal license review.
+- **License:** The repository includes an MIT `LICENSE` file. It also contains additional MIT notices for portions originating from SvelteKit and Vite. GitHub's repository metadata currently reports `NOASSERTION`, so check the relevant package and dependency notices when doing a formal license review.
 - **Repository status:** Public and not archived.
 
 The star and fork counts above are a snapshot from the GitHub REST API checked on **30 December 2026**. They will change; they are not a permanent project statistic.
@@ -25,9 +25,9 @@ Astro uses an approach commonly called *Islands Architecture*. A page can be mos
 
 Astro components render to HTML by default. If you bring in a React, Preact, Svelte, Vue or Solid component, it does not automatically become a browser-side app. You opt into hydration with a directive such as:
 
-- client:load — hydrate as the page loads.
-- client:idle — wait until the browser is idle.
-- client:visible — wait until the component enters the viewport.
+- `client:load` — hydrate as the page loads.
+- `client:idle` — wait until the browser is idle.
+- `client:visible` — wait until the component enters the viewport.
 
 That gives you control over when interactive code is sent to the browser. It also means you need to understand the server/client boundary; adding a component is not the same thing as making it interactive.
 
@@ -51,9 +51,9 @@ The performance benefit also depends on how you use it. If you mark every compon
 
 The latest GitHub release at the time of this check was **astro@7.5.5**, published on **29 December 2026**.
 
-One patch fixed an HTML edge case: a dynamic attribute value containing text such as </noscript> could cause the browser to close a surrounding <noscript> or <iframe> element early, even though the text was inside a quoted attribute. Astro now escapes < in attribute values as well as & and quotes.
+One patch fixed an HTML edge case: a dynamic attribute value containing text such as `</noscript>` could cause the browser to close a surrounding `<noscript>` or `<iframe>` element early, even though the text was inside a quoted attribute. Astro now escapes `<` in attribute values as well as `&` and quotes.
 
-The same release also fixed an incremental-build fallback when a pruned content-entry error was wrapped in Error.cause. These are small fixes, but they show the kind of framework work that matters in production: HTML correctness and build reliability, not just new headline features.
+The same release also fixed an incremental-build fallback when a pruned content-entry error was wrapped in `Error.cause`. These are small fixes, but they show the kind of framework work that matters in production: HTML correctness and build reliability, not just new headline features.
 
 The repository was pushed on 29 December and its latest release was published that day. GitHub reported 180 open issues when checked on 30 December. That number is context, not a verdict on project quality; a framework with this much usage will naturally have an active issue queue.
 
@@ -65,7 +65,7 @@ The repository recommends starting a project with:
 npm create astro@latest
 ```
 
-You can also install it in an existing project with npm install astro. Start with the official [Getting Started guide](https://docs.astro.build/en/getting-started/), then read the [Islands Architecture guide](https://docs.astro.build/en/concepts/islands/) before adding client-side framework components.
+You can also install it in an existing project with `npm install astro`. Start with the official [Getting Started guide](https://docs.astro.build/en/getting-started/), then read the [Islands Architecture guide](https://docs.astro.build/en/concepts/islands/) before adding client-side framework components.
 
 ## Sources checked
 
