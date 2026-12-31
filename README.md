@@ -8,6 +8,7 @@ Each edition includes direct source links, a plain-English explanation, practica
 
 | Date | Project | Area |
 |---|---|---|
+| [2026-12-31](discoveries/2026-12-31-ollama.md) | [Ollama](https://github.com/ollama/ollama) | AI/ML · local inference · developer tooling |
 | [2026-12-30](discoveries/2026-12-30-withastro-astro.md) | [Astro](https://github.com/withastro/astro) | Web development · content-first sites · islands architecture |
 | [2026-12-29](discoveries/2026-12-29-netbird.md) | [NetBird](https://github.com/netbirdio/netbird) | Cybersecurity · networking · zero-trust access |
 | [2026-12-28](discoveries/2026-12-28-microsoft-markitdown.md) | [MarkItDown](https://github.com/microsoft/markitdown) | Python · document processing · LLM tooling |
@@ -20,7 +21,8 @@ Each edition includes direct source links, a plain-English explanation, practica
 3. Record the date and source used for each metric. If a metric cannot be verified, say so.
 4. Do not claim a license, security status, maintenance level, or feature that has not been checked.
 5. Avoid repeating projects already featured in this collection.
-6. This is an independent discovery collection; it is not affiliated with or endorsed by featured projects.
+6. Write in a natural editorial voice: specific observations over generic praise, no filler, and clear caveats where they matter.
+7. This is an independent discovery collection; it is not affiliated with or endorsed by featured projects.
 
 ## Verification
 
