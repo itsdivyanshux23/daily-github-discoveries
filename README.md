@@ -8,6 +8,7 @@ Each edition includes direct source links, a plain-English explanation, practica
 
 | Date | Project | Area |
 |---|---|---|
+| [2027-01-01](discoveries/2027-01-01-mattpocock-skills.md) | [Matt Pocock's Skills](https://github.com/mattpocock/skills) | Developer productivity · coding-agent workflows · engineering practices |
 | [2026-12-31](discoveries/2026-12-31-ollama.md) | [Ollama](https://github.com/ollama/ollama) | AI/ML · local inference · developer tooling |
 | [2026-12-30](discoveries/2026-12-30-withastro-astro.md) | [Astro](https://github.com/withastro/astro) | Web development · content-first sites · islands architecture |
 | [2026-12-29](discoveries/2026-12-29-netbird.md) | [NetBird](https://github.com/netbirdio/netbird) | Cybersecurity · networking · zero-trust access |
