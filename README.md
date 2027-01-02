@@ -30,6 +30,16 @@ Each edition includes direct source links, a plain-English explanation, practica
 
 Information is checked against the featured repository's GitHub page and README. Where GitHub API fields are unavailable through the connected tools, editions label secondary-source metrics and link to the source.
 
+## Local link checks
+
+Run the dependency-free Markdown link checker with:
+
+```bash
+node scripts/check-local-markdown-links.mjs
+```
+
+GitHub Actions runs the same check on pull requests and pushes to `main`. It verifies relative links to files and directories in this repository; external URLs are documented as sources but are not fetched by CI.
+
 ---
 
 Maintained by [@itsdivyanshux23](https://github.com/itsdivyanshux23).
